@@ -1,10 +1,6 @@
 # Remote Sensing Perception Foundation Models
 
-[Overview](./README.md) · [Image-level](#image-level) · [Region-level](#region-level) · [Pixel-level](#pixel-level) · [Interactive](#interactive) · [Additional evaluation models](#additional-evaluation-models)
-
-Figure 3 groups perception models by the level at which they connect language to an image. Image-level models align whole scenes with text. Region-level models locate objects, pixel-level models predict masks, and interactive models accept prompts or follow-up questions.
-
-The first four groups follow Section 3.1. The final group collects additional methods from the evaluation tables. See the [task index](./README.md#model-capabilities) for the capabilities reported in Table 2.
+[Overview](./README.md) · [Image-level](#image-level) · [Region-level](#region-level) · [Pixel-level](#pixel-level) · [Interactive](#interactive) · [Other perception models](#other-perception-models)
 
 ## Image-level
 
@@ -18,14 +14,14 @@ The first four groups follow Section 3.1. The final group collects additional me
 
 ## Region-level
 
-Figure 3 names GLIP. Section 3.1 cites [Barbier et al. (2024)](http://dx.doi.org/10.1109/IGARSS53475.2024.10642561) on adapting foundation models for detection, but does not identify a separate GLIP paper.
-
 | Model | Paper Title | Year | Publication | Paper |
 |---|---|---|---|---|
 | LAE-DINO | Locate anything on earth: Advancing open-vocabulary object detection for remote sensing community | 2025 | AAAI 2025 | [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32672) |
 | EagleVision | Eaglevision: Object-level attribute multimodal llm for remote sensing | 2025 | arXiv | [Paper](http://arxiv.org/abs/2503.23330) |
 | CastDet | Toward open vocabulary aerial object detection with clip-activated student-teacher learning | 2024 | ECCV 2024 | [Paper](http://dx.doi.org/10.1007/978-3-031-73016-0_25) |
 | GLIP | — | — | — | — |
+
+[How to efficiently adapt foundation models to remote sensing for object detection?](http://dx.doi.org/10.1109/IGARSS53475.2024.10642561)
 
 ## Pixel-level
 
@@ -37,8 +33,6 @@ Figure 3 names GLIP. Section 3.1 cites [Barbier et al. (2024)](http://dx.doi.org
 | RSRefSeg 2 | Rsrefseg 2: Decoupling referring remote sensing image segmentation with foundation models | 2025 | TGRS 2025 | [Paper](http://dx.doi.org/10.1109/TGRS.2025.3647535) |
 
 ## Interactive
-
-EarthVQA appears here for its SOBA framework and under [question answering](./datasets.md#question-answering) for the dataset.
 
 | Model | Paper Title | Year | Publication | Paper |
 |---|---|---|---|---|
@@ -57,9 +51,7 @@ EarthVQA appears here for its SOBA framework and under [question answering](./da
 | RSGPT | RSGPT: A Remote Sensing Vision Language Model and Benchmark | 2023 | ISPRS 2025 | [Paper](https://arxiv.org/abs/2307.15266) |
 | GeoChat | GeoChat: Grounded Large Vision-Language Model for Remote Sensing | 2023 | CVPR 2024 | [Paper](https://arxiv.org/abs/2311.15826) |
 
-## Additional evaluation models
-
-These methods appear in Tables 5, 7, 9, 13, 17 and 19. Figure 2 also places RemoteShield in 2026 but gives no separate bibliographic entry.
+## Other perception models
 
 | Model | Paper Title | Year | Publication | Paper |
 |---|---|---|---|---|
@@ -79,5 +71,7 @@ These methods appear in Tables 5, 7, 9, 13, 17 and 19. Figure 2 also places Remo
 | BITA | Bootstrapping interactive image–text alignment for remote sensing image captioning | 2024 | TGRS 2024 | [Paper](http://dx.doi.org/10.1109/TGRS.2024.3359316) |
 | ChangeCLIP | Changeclip: Remote sensing change detection with multimodal vision-language representation learning | 2024 | ISPRS 2024 | [Paper](http://dx.doi.org/10.1016/j.isprsjprs.2024.01.004) |
 | SemiCD-VL | Semicd-vl: Visual-language model guidance makes better semi-supervised change detector | 2024 | TGRS 2024 | [Paper](http://dx.doi.org/10.1109/TGRS.2024.3512548) |
+
+- RemoteShield (2026)
 
 [Back to overview](./README.md)

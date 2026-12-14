@@ -2,10 +2,6 @@
 
 [Overview](./README.md) · [Visual pretraining](#visual-pretraining)
 
-The survey compares these visual models on scene classification (Table 4), detection (Table 11), semantic segmentation (Table 15) and change detection (Table 19). The tables use different datasets and training protocols. Check the split and metric before comparing results.
-
-Table 15 lists SAMRS as a baseline. The [dataset entry](./datasets.md#semantic-and-instance-segmentation) points to the same paper. Table 19 evaluates RingMo as RingMo-BiT-SwinB.
-
 ## Visual pretraining
 
 | Model | Paper Title | Year | Publication | Paper |
@@ -33,6 +29,10 @@ Table 15 lists SAMRS as a baseline. The [dataset entry](./datasets.md#semantic-a
 | GASSL | Geography-Aware Self-Supervised Learning | 2021 | ICCV 2021 | [Paper](https://ieeexplore.ieee.org/document/9711401) |
 | SeCo | Seasonal Contrast: Unsupervised Pre-Training From Uncurated Remote Sensing Data | 2021 | ICCV 2021 | [Paper](https://ieeexplore.ieee.org/document/9710545) |
 
-Figure 2 also names RingMo-Sense, Cross-Scale MAE and RingMo-SAM in the 2022–2023 group. The bibliography does not identify individual papers for these labels.
+### Other models
+
+- RingMo-Sense
+- Cross-Scale MAE
+- RingMo-SAM
 
 [Back to overview](./README.md)

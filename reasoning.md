@@ -1,10 +1,6 @@
 # Remote Sensing Reasoning Models
 
-[Overview](./README.md) · [Supervised fine-tuning](#supervised-fine-tuning) · [SFT and reinforcement learning](#sft-and-reinforcement-learning) · [Pure reinforcement learning](#pure-reinforcement-learning) · [Additional evaluation models](#additional-evaluation-models)
-
-Section 3.2 distinguishes models by how they learn to reason. Supervised fine-tuning (SFT) uses annotated examples. The combined approach adds reinforcement learning (RL) after SFT. Pure RL methods learn from rewards without an initial supervised reasoning stage.
-
-The first three groups follow Figure 3. The final group lists two segmentation and change detection methods from Tables 17 and 19.
+[Overview](./README.md) · [Supervised fine-tuning](#supervised-fine-tuning) · [SFT and reinforcement learning](#sft-and-reinforcement-learning) · [Pure reinforcement learning](#pure-reinforcement-learning) · [Segmentation and change detection](#segmentation-and-change-detection)
 
 ## Supervised fine-tuning
 
@@ -38,7 +34,7 @@ The first three groups follow Figure 3. The final group lists two segmentation a
 | FineRS | FineRS: Fine-grained Reasoning and Segmentation of Small Objects with Reinforcement Learning | 2025 | NeurIPS 2025 | [Paper](https://arxiv.org/abs/2510.21311) |
 | Geo-R1 | Geo-R1: Improving Few-Shot Geospatial Referring Expression Understanding with Reinforcement Fine-Tuning | 2025 | ISPRS 2026 | [Paper](https://arxiv.org/abs/2509.21976) |
 
-## Additional evaluation models
+## Segmentation and change detection
 
 | Model | Paper Title | Year | Publication | Paper |
 |---|---|---|---|---|

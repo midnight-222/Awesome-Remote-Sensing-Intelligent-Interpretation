@@ -2,11 +2,7 @@
 
 [Overview](./README.md) · [Single-agent systems](#single-agent-systems) · [Multi-agent systems](#multi-agent-systems)
 
-Section 3.3 distinguishes systems in which one controller plans and calls tools from those that coordinate several specialists. Figure 3 groups the following systems and evaluation benchmarks by that distinction.
-
 ## Single-agent systems
-
-RemoteAgent uses the [VagueEO dataset](./datasets.md#agent-interaction) to learn how to interpret ambiguous requests.
 
 | Model | Paper Title | Year | Publication | Paper |
 |---|---|---|---|---|
